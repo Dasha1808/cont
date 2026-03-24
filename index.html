@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Контакты шиномонтажа | ШиноПрофи Красноярск — адрес, телефон, карта проезда</title>
+  <meta name="description" content="Контактная информация шиномонтажа в Красноярске: адрес, телефон, режим работы, схема проезда, карта. Онлайн-запись и обратная связь 24/7.">
+  <meta name="theme-color" content="#0a0b10">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #010101;
+      color: #FFFFFF;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(20px);
+      background: rgba(1, 1, 1, 0.6);
+      border-bottom: 1px solid rgba(255, 59, 48, 0.25);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.4rem;
+      letter-spacing: -0.3px;
+    }
+
+    .logo-icon {
+      background: linear-gradient(135deg, #FF3B30, #FF6B4A);
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 14px;
+      font-weight: 800;
+      color: white;
+      font-size: 1.2rem;
+      box-shadow: 0 0 25px rgba(255, 59, 48, 0.5);
+    }
+
+    .logo-text {
+      background: linear-gradient(135deg, #FFFFFF, #FF3B30);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #E8E8E8;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: 0.2s;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #FF3B30, #FF8A5C);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #FF3B30;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #FF3B30, #E62E24);
+      color: white;
+      border: none;
+      padding: 10px 28px;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 20px rgba(255, 59, 48, 0.4);
+      text-decoration: none;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(255, 59, 48, 0.6);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid rgba(255, 59, 48, 0.6);
+      padding: 10px 28px;
+      border-radius: 40px;
+      font-weight: 500;
+      color: #FF3B30;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 59, 48, 0.15);
+      border-color: #FF3B30;
+      transform: translateY(-2px);
+    }
+
+    /* Hero секция */
+    .page-hero {
+      padding: 60px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      top: -30%;
+      right: -20%;
+      width: 80%;
+      height: 140%;
+      background: radial-gradient(circle, rgba(255, 59, 48, 0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      background: rgba(255, 59, 48, 0.15);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 20px;
+      border-radius: 60px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #FF3B30;
+      margin-bottom: 24px;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 59, 48, 0.3);
+    }
+
+    .page-hero h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, #FFFFFF, #FFB8A8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .page-hero p {
+      font-size: 1.1rem;
+      color: #B0B0C0;
+      max-width: 700px;
+    }
+
+    /* Контактная сетка */
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      margin: 40px 0 60px;
+    }
+
+    /* Контактные карточки */
+    .contact-info-card {
+      background: rgba(18, 20, 28, 0.5);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 59, 48, 0.2);
+      border-radius: 32px;
+      padding: 40px;
+      transition: all 0.4s ease;
+    }
+
+    .contact-info-card:hover {
+      border-color: rgba(255, 59, 48, 0.5);
+      transform: translateY(-4px);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .contact-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .contact-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, rgba(255, 59, 48, 0.2), rgba(255, 59, 48, 0.05));
+      border-radius: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      color: #FF3B30;
+      flex-shrink: 0;
+    }
+
+    .contact-details h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      color: #FF3B30;
+    }
+
+    .contact-details p {
+      color: #E0E0E0;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .contact-details a {
+      color: #E0E0E0;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .contact-details a:hover {
+      color: #FF3B30;
+    }
+
+    /* Социальные сети */
+    .social-links {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .social-links h3 {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 16px;
+    }
+
+    .social-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(255, 59, 48, 0.1);
+      border-radius: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      color: #FF3B30;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .social-icon:hover {
+      background: #FF3B30;
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    /* Карта */
+    .map-card {
+      background: rgba(18, 20, 28, 0.5);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 59, 48, 0.2);
+      border-radius: 32px;
+      overflow: hidden;
+      transition: all 0.4s ease;
+    }
+
+    .map-card:hover {
+      border-color: rgba(255, 59, 48, 0.5);
+    }
+
+    .map-container {
+      width: 100%;
+      height: 400px;
+      background: #1a1c26;
+      position: relative;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .map-address {
+      padding: 24px;
+      background: rgba(0, 0, 0, 0.5);
+      border-top: 1px solid rgba(255, 59, 48, 0.2);
+    }
+
+    /* Режим работы */
+    .schedule-section {
+      margin: 60px 0;
+    }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+      margin-top: 32px;
+    }
+
+    .schedule-card {
+      background: rgba(18, 20, 28, 0.4);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 59, 48, 0.2);
+      border-radius: 28px;
+      padding: 32px;
+      transition: all 0.3s ease;
+    }
+
+    .schedule-card:hover {
+      border-color: rgba(255, 59, 48, 0.5);
+      transform: translateY(-4px);
+    }
+
+    .schedule-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 24px;
+      color: #FF3B30;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .schedule-list {
+      list-style: none;
+    }
+
+    .schedule-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .schedule-list li:last-child {
+      border-bottom: none;
+    }
+
+    .schedule-day {
+      font-weight: 500;
+    }
+
+    .schedule-time {
+      color: #FF3B30;
+      font-weight: 600;
+    }
+
+    .special-note {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 0.85rem;
+      color: #B0B0C0;
+    }
+
+    /* Схема проезда */
+    .route-section {
+      margin: 60px 0;
+    }
+
+    .route-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      margin-top: 32px;
+    }
+
+    .route-card {
+      background: rgba(18, 20, 28, 0.4);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 59, 48, 0.2);
+      border-radius: 28px;
+      padding: 32px;
+    }
+
+    .route-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      color: #FF3B30;
+    }
+
+    .route-list {
+      list-style: none;
+    }
+
+    .route-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 20px;
+      color: #E0E0E0;
+    }
+
+    .route-list li i {
+      color: #FF3B30;
+      margin-top: 4px;
+      width: 20px;
+    }
+
+    .landmark {
+      background: rgba(255, 59, 48, 0.1);
+      padding: 12px 16px;
+      border-radius: 16px;
+      margin-top: 20px;
+      border-left: 3px solid #FF3B30;
+    }
+
+    /* Форма обратной связи */
+    .feedback-section {
+      margin: 60px 0;
+    }
+
+    .feedback-card {
+      background: linear-gradient(135deg, rgba(25, 27, 37, 0.95), rgba(10, 11, 16, 0.95));
+      border-radius: 48px;
+      padding: 48px;
+      border: 1px solid rgba(255, 59, 48, 0.3);
+    }
+
+    .feedback-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .form-group-full {
+      grid-column: span 2;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: 60px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .form-group textarea {
+      border-radius: 24px;
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: #FF3B30;
+      box-shadow: 0 0 0 3px rgba(255, 59, 48, 0.2);
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      color: #B0B0C0;
+      font-size: 0.9rem;
+    }
+
+    /* Преимущества */
+    .advantages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      margin: 60px 0;
+    }
+
+    .advantage-item {
+      text-align: center;
+      padding: 24px;
+      background: rgba(18, 20, 28, 0.3);
+      border-radius: 24px;
+      transition: all 0.3s ease;
+    }
+
+    .advantage-item:hover {
+      background: rgba(255, 59, 48, 0.05);
+      transform: translateY(-4px);
+    }
+
+    .advantage-icon {
+      font-size: 2rem;
+      color: #FF3B30;
+      margin-bottom: 16px;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255, 59, 48, 0.2);
+      margin-top: 80px;
+      padding: 48px 0 32px;
+      background: #010101;
+    }
+
+    .toast-msg {
+      visibility: hidden;
+      min-width: 280px;
+      background: linear-gradient(135deg, #1e2f3a, #0f1a22);
+      color: #fff;
+      text-align: center;
+      border-radius: 60px;
+      padding: 14px 24px;
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      z-index: 1000;
+      font-weight: 500;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 59, 48, 0.3);
+    }
+
+    .toast-msg.show {
+      visibility: visible;
+      opacity: 1;
+      transform: translateX(-50%) translateY(-10px);
+    }
+
+    @media (max-width: 900px) {
+      .page-hero h1 {
+        font-size: 2.2rem;
+      }
+      .nav-links {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: block;
+      }
+      .contacts-grid,
+      .route-grid,
+      .feedback-form {
+        grid-template-columns: 1fr;
+      }
+      .form-group-full {
+        grid-column: span 1;
+      }
+      .feedback-card {
+        padding: 32px 24px;
+      }
+    }
+
+    .mobile-menu-btn {
+      background: rgba(255, 59, 48, 0.2);
+      border: 1px solid rgba(255, 59, 48, 0.3);
+      color: white;
+      font-size: 1.6rem;
+      cursor: pointer;
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(1, 1, 1, 0.98);
+      backdrop-filter: blur(20px);
+      z-index: 200;
+      padding: 32px;
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    }
+
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer a {
+      display: block;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(255, 59, 48, 0.1);
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .drawer a:hover {
+      color: #FF3B30;
+      padding-left: 12px;
+    }
+
+    .city-tag {
+      background: rgba(255, 59, 48, 0.2);
+      padding: 4px 14px;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #FF3B30, #FF8A5C);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .small-note {
+      font-size: 0.7rem;
+      color: #8A8A9A;
+      margin-top: 16px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<div id="toast" class="toast-msg">✅ Сообщение отправлено! Мы свяжемся с вами.</div>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon"><i class="fas fa-car-side"></i></div>
+      <span class="logo-text">ШиноПрофи</span>
+    </div>
+    <div class="nav-links">
+      <a href="#">Главная</a>
+      <a href="#">Услуги</a>
+      <a href="#">Цены</a>
+      <a href="#" class="active">Контакты</a>
+      <a href="tel:+74951234567" class="btn-primary"><i class="fas fa-phone-alt"></i> +7 (495) 123-45-67</a>
+    </div>
+    <button class="mobile-menu-btn" id="menuToggle"><i class="fas fa-bars"></i></button>
+  </div>
+</header>
+
+<div class="drawer" id="mobileDrawer">
+  <button id="closeDrawer" style="background:none; border:none; color:white; font-size:1.8rem; float:right; cursor:pointer;"><i class="fas fa-times"></i></button>
+  <div style="margin-top: 80px;">
+    <a href="#">Главная</a>
+    <a href="#">Услуги</a>
+    <a href="#">Цены</a>
+    <a href="#">Контакты</a>
+    <a href="tel:+74951234567" style="color:#FF3B30;">+7 (495) 123-45-67</a>
+  </div>
+</div>
+
+<main>
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="hero-badge"><i class="fas fa-map-marker-alt"></i> Свяжитесь с нами</div>
+      <h1>Контакты <span class="gradient-text">шиномонтажа</span><br>в Красноярске</h1>
+      <p>Мы всегда на связи! Звоните, пишите или приезжайте — наши специалисты готовы помочь вам с любыми вопросами.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- Контактная информация и карта -->
+    <div class="contacts-grid">
+      <div class="contact-info-card">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="contact-details">
+            <h3>Адрес сервиса</h3>
+            <p>г. Красноярск, ул. Автомобильная, д. 15, стр. 2</p>
+            <p style="font-size: 0.85rem; color: #B0B0C0; margin-top: 4px;">📍 м. Автозаводская, 5 минут пешком</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="contact-details">
+            <h3>Телефоны</h3>
+            <p><a href="tel:+74951234567">+7 (495) 123-45-67</a> — круглосуточно</p>
+            <p><a href="tel:+79257778899">+7 (925) 777-88-99</a> — WhatsApp / Telegram</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-details">
+            <h3>Электронная почта</h3>
+            <p><a href="mailto:info@shinoprofi.ru">info@shinoprofi.ru</a> — по вопросам сотрудничества</p>
+            <p><a href="mailto:service@shinoprofi.ru">service@shinoprofi.ru</a> — запись и консультации</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div class="contact-details">
+            <h3>Режим работы</h3>
+            <p>Ежедневно: 08:00 – 22:00</p>
+            <p>Выездной шиномонтаж: 24/7</p>
+          </div>
+        </div>
+        <div class="social-links">
+          <h3>Мы в соцсетях</h3>
+          <div class="social-icons">
+            <a href="#" class="social-icon"><i class="fab fa-vk"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-telegram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <div class="map-container">
+          <iframe 
+            src="https://yandex.ru/map-widget/v1/?ll=92.893%2C56.018&z=14&pt=92.893,56.018,pm2rdm&l=map"
+            allowfullscreen="true"
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="map-address">
+          <p><i class="fas fa-location-dot" style="color:#FF3B30;"></i> <strong>Точный адрес:</strong> г. Красноярск, ул. Автомобильная, 15, стр. 2</p>
+          <p style="font-size: 0.85rem; margin-top: 8px;"><i class="fas fa-car"></i> Парковка для клиентов: 10 машиномест</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Режим работы детально -->
+    <div class="schedule-section">
+      <div class="hero-badge"><i class="fas fa-calendar-alt"></i> График работы</div>
+      <h2 class="section-title" style="font-size: 2rem; margin-bottom: 8px;">Режим работы <span class="gradient-text">сервиса</span></h2>
+      <div class="schedule-grid">
+        <div class="schedule-card">
+          <h3><i class="fas fa-store"></i> Стационарный сервис</h3>
+          <ul class="schedule-list">
+            <li><span class="schedule-day">Понедельник – Пятница</span><span class="schedule-time">08:00 – 22:00</span></li>
+            <li><span class="schedule-day">Суббота</span><span class="schedule-time">09:00 – 21:00</span></li>
+            <li><span class="schedule-day">Воскресенье</span><span class="schedule-time">10:00 – 20:00</span></li>
+          </ul>
+          <div class="special-note">
+            <i class="fas fa-info-circle"></i> В праздничные дни работаем по графику воскресенья
+          </div>
+        </div>
+        <div class="schedule-card">
+          <h3><i class="fas fa-truck"></i> Выездной шиномонтаж</h3>
+          <ul class="schedule-list">
+            <li><span class="schedule-day">Понедельник – Воскресенье</span><span class="schedule-time">Круглосуточно</span></li>
+            <li><span class="schedule-day">Выезд по городу</span><span class="schedule-time">30-60 минут</span></li>
+            <li><span class="schedule-day">Выезд за город</span><span class="schedule-time">По договоренности</span></li>
+          </ul>
+          <div class="special-note">
+            <i class="fas fa-phone"></i> Для выезда звоните по номеру +7 (495) 123-45-67
+          </div>
+        </div>
+        <div class="schedule-card">
+          <h3><i class="fas fa-headset"></i> Колл-центр и поддержка</h3>
+          <ul class="schedule-list">
+            <li><span class="schedule-day">Понедельник – Пятница</span><span class="schedule-time">09:00 – 21:00</span></li>
+            <li><span class="schedule-day">Суббота – Воскресенье</span><span class="schedule-time">10:00 – 19:00</span></li>
+            <li><span class="schedule-day">Онлайн-запись</span><span class="schedule-time">24/7</span></li>
+          </ul>
+          <div class="special-note">
+            <i class="fab fa-telegram"></i> Чат-бот в Telegram отвечает круглосуточно
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Схема проезда -->
+    <div class="route-section">
+      <div class="hero-badge"><i class="fas fa-directions"></i> Как добраться</div>
+      <h2 class="section-title" style="font-size: 2rem; margin-bottom: 8px;">Схема <span class="gradient-text">проезда</span></h2>
+      <div class="route-grid">
+        <div class="route-card">
+          <h3><i class="fas fa-train"></i> На общественном транспорте</h3>
+          <ul class="route-list">
+            <li><i class="fas fa-subway"></i> <strong>Метро:</strong> станция «Автозаводская», выход к ул. Автомобильной, 5 минут пешком</li>
+            <li><i class="fas fa-bus"></i> <strong>Автобусы:</strong> № 12, 34, 56, 78 — остановка «Автомобильная»</li>
+            <li><i class="fas fa-tram"></i> <strong>Трамваи:</strong> № 4, 7, 9 — остановка «Улица Автомобильная»</li>
+            <li><i class="fas fa-taxi"></i> <strong>Такси:</strong> ориентир — ТЦ «Автомобильный», въезд со стороны ул. Автомобильной</li>
+          </ul>
+        </div>
+        <div class="route-card">
+          <h3><i class="fas fa-car"></i> На автомобиле</h3>
+          <ul class="route-list">
+            <li><i class="fas fa-route"></i> С трассы М-53 (Сибирский тракт): поворот на ул. Автомобильную, через 500 м — сервис слева</li>
+            <li><i class="fas fa-road"></i> С ул. Свободный: двигайтесь по ул. Семафорной, поворот на ул. Автомобильную</li>
+            <li><i class="fas fa-parking"></i> <strong>Парковка:</strong> собственная парковка на 10 машиномест, въезд со стороны ул. Автомобильной</li>
+          </ul>
+          <div class="landmark">
+            <i class="fas fa-building"></i> <strong>Ориентиры:</strong> Напротив ТЦ «Автомобильный», рядом с АЗС «Газпромнефть»
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Форма обратной связи -->
+    <div class="feedback-section">
+      <div class="feedback-card">
+        <div style="text-align: center;">
+          <div class="hero-badge" style="display: inline-flex; margin-bottom: 16px;"><i class="fas fa-comment-dots"></i> Напишите нам</div>
+          <h2 style="font-size: 2rem; margin-bottom: 12px;">Есть вопросы? <span class="gradient-text">Свяжитесь с нами</span></h2>
+          <p style="color: #B0B0C0;">Заполните форму, и мы ответим в течение 15 минут</p>
+        </div>
+        <form id="contactForm" class="feedback-form">
+          <div class="form-group">
+            <label>Ваше имя *</label>
+            <input type="text" id="contactName" placeholder="Иван Иванов" required>
+          </div>
+          <div class="form-group">
+            <label>Номер телефона *</label>
+            <input type="tel" id="contactPhone" placeholder="+7 (999) 123-45-67" required>
+          </div>
+          <div class="form-group-full">
+            <label>Тема обращения</label>
+            <select id="contactSubject">
+              <option value="Запись на шиномонтаж">Запись на шиномонтаж</option>
+              <option value="Вопрос о ценах">Вопрос о ценах</option>
+              <option value="Сотрудничество">Сотрудничество</option>
+              <option value="Жалоба/предложение">Жалоба / предложение</option>
+              <option value="Другое">Другое</option>
+            </select>
+          </div>
+          <div class="form-group-full">
+            <label>Сообщение *</label>
+            <textarea id="contactMessage" placeholder="Опишите ваш вопрос или оставьте комментарий..." required></textarea>
+          </div>
+          <div class="form-group-full">
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;"><i class="fas fa-paper-plane"></i> Отправить сообщение</button>
+          </div>
+          <div class="small-note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных</div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Преимущества -->
+    <div class="advantages-grid">
+      <div class="advantage-item">
+        <div class="advantage-icon"><i class="fas fa-clock"></i></div>
+        <h4>Быстрый ответ</h4>
+        <p style="font-size: 0.85rem; color: #B0B0C0;">Отвечаем на звонки и сообщения в течение 5 минут</p>
+      </div>
+      <div class="advantage-item">
+        <div class="advantage-icon"><i class="fas fa-calendar-check"></i></div>
+        <h4>Онлайн-запись 24/7</h4>
+        <p style="font-size: 0.85rem; color: #B0B0C0;">Записывайтесь в любое время через сайт</p>
+      </div>
+      <div class="advantage-item">
+        <div class="advantage-icon"><i class="fas fa-robot"></i></div>
+        <h4>Чат-бот в Telegram</h4>
+        <p style="font-size: 0.85rem; color: #B0B0C0;">Мгновенные ответы на частые вопросы</p>
+      </div>
+      <div class="advantage-item">
+        <div class="advantage-icon"><i class="fas fa-truck"></i></div>
+        <h4>Выезд 24/7</h4>
+        <p style="font-size: 0.85rem; color: #B0B0C0;">Помощь на дороге в любое время суток</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px;">
+      <div><strong style="font-size: 1.3rem;">ШиноПрофи</strong><p style="margin-top: 12px; color:#9A9AAC;">Профессиональный шиномонтаж в Красноярске</p></div>
+      <div><strong>Услуги</strong><p><a href="#" style="color:#FF3B30; text-decoration: none;">Сезонная смена</a></p><p><a href="#" style="color:#FF3B30; text-decoration: none;">Балансировка</a></p><p><a href="#" style="color:#FF3B30; text-decoration: none;">Ремонт шин</a></p></div>
+      <div><strong>Контакты</strong><p><i class="fas fa-phone-alt"></i> +7 (495) 123-45-67</p><p><i class="fab fa-telegram"></i> @shinoprofi</p><p><i class="fas fa-map-marker-alt"></i> Красноярск, ул. Автомобильная, 15</p></div>
+    </div>
+    <div style="border-top: 1px solid rgba(255,59,48,0.2); margin-top: 48px; padding-top: 24px; text-align: center; font-size: 0.8rem; color:#7A7A8A;">© 2026 ШиноПрофи. Все права защищены.</div>
+  </div>
+</footer>
+
+<script>
+  // Мобильное меню
+  const menuBtn = document.getElementById('menuToggle');
+  const drawer = document.getElementById('mobileDrawer');
+  const closeDrawer = document.getElementById('closeDrawer');
+  if(menuBtn) {
+    menuBtn.onclick = () => drawer.classList.add('open');
+    if(closeDrawer) closeDrawer.onclick = () => drawer.classList.remove('open');
+  }
+
+  document.querySelectorAll('.drawer a').forEach(link => {
+    link.addEventListener('click', () => drawer.classList.remove('open'));
+  });
+
+  // Форма обратной связи
+  const contactForm = document.getElementById('contactForm');
+  const toast = document.getElementById('toast');
+
+  function showToast(message) {
+    toast.textContent = message || "✅ Сообщение отправлено! Мы свяжемся с вами.";
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 3500);
+  }
+
+  if(contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const phone = document.getElementById('contactPhone').value.trim();
+      const subject = document.getElementById('contactSubject').value;
+      const message = document.getElementById('contactMessage').value.trim();
+
+      if(!name) return showToast("⚠️ Пожалуйста, укажите ваше имя");
+      if(!phone) return showToast("⚠️ Введите номер телефона");
+      if(!message) return showToast("⚠️ Напишите сообщение");
+
+      console.log(`Сообщение от ${name}, тел: ${phone}, тема: ${subject}, текст: ${message}`);
+      showToast(`✅ Спасибо, ${name}! Мы ответим вам в ближайшее время.`);
+
+      document.getElementById('contactName').value = '';
+      document.getElementById('contactPhone').value = '';
+      document.getElementById('contactMessage').value = '';
+    });
+  }
+
+  // Плавный скролл
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if(href === "#" || href === "") return;
+      const target = document.querySelector(href);
+      if(target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
